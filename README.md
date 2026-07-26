@@ -20,6 +20,7 @@ Garuda is an explainable AI investigation platform for Karnataka State Police, b
 - Backend: Python, FastAPI, SQLAlchemy, Pydantic.
 - Database: PostgreSQL.
 - AI: Gemini 2.5 Flash through an isolated provider layer. The current demo runs safely without a Gemini key by using evidence-backed local responses.
+- Deployed on Zoho Catalyst.
 
 ## Repository Structure
 
